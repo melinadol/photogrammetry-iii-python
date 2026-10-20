@@ -2,12 +2,12 @@
 
 Two sets of exercises:
 
-1. **[Photogrammetry III, NTUA](#photogrammetry-iii-ntua)**: classical digital photogrammetry, rewritten in Python (below).
-2. **[MSc Computer Vision & Photogrammetry, UniWA](msc-computer-vision-uniwa/)**: vanishing points, DLT camera calibration, homography rectification, fundamental matrix with SIFT + RANSAC, dense stereo matching (MATLAB & Python/OpenCV).
+1. **[Photogrammetry III, NTUA (2017)](#photogrammetry-iii-ntua-2017)**: classical digital photogrammetry, rewritten in Python (below).
+2. **[MSc Computer Vision & Photogrammetry, UniWA (2022–2024)](msc-computer-vision-uniwa/)**: vanishing points, DLT camera calibration, homography rectification, fundamental matrix with SIFT + RANSAC, dense stereo matching (MATLAB & Python/OpenCV).
 
-## Photogrammetry III, NTUA
+## Photogrammetry III, NTUA (2017)
 
-Python solutions to the laboratory exercises of **Photogrammetry III** (7th semester, School of Rural, Surveying & Geoinformatics Engineering, **National Technical University of Athens**, Laboratory of Photogrammetry).
+Python solutions to the laboratory exercises of **Photogrammetry III** (7th semester, 2017, School of Rural, Surveying & Geoinformatics Engineering, **National Technical University of Athens**, Laboratory of Photogrammetry).
 The course was taught in MATLAB. Here every exercise is rewritten from scratch in Python with NumPy, with the core algorithms (convolution, histogram equalisation, collinearity, affine and projective least squares, bilinear resampling, epipolar normalisation, correlation matching) written out rather than taken from a library.
 
 | # | Topic | Script | What it does |

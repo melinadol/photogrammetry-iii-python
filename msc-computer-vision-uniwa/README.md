@@ -1,6 +1,6 @@
 # MSc coursework: Computer Vision & Photogrammetry
 
-Assignments from the course **Computer Vision & Photogrammetry** of the **MSc in Artificial Intelligence & Visual Computing**, University of West Attica (Photogrammetry & Computer Vision Lab), 2023–24.
+Assignments from the course **Computer Vision & Photogrammetry** of the **MSc in Artificial Intelligence & Visual Computing**, University of West Attica (Photogrammetry & Computer Vision Lab). MSc 2022–2024; this course 2023–24.
 Code and reports by Maria Melina Dolapsaki (student ID aivc22004). Exercises 1–4 are in MATLAB, 5–6 in Python (OpenCV, NumPy). The reports are in Greek.
 
 | # | Topic | Files | Methods |

@@ -6,6 +6,7 @@ Code and reports by Maria Melina Dolapsaki (student ID aivc22004). Exercises 1�
 | # | Topic | Files | Methods |
 |---|---|---|---|
 | 1 | Vanishing points & vanishing line | `01_vanishing_line/` | homogeneous coordinates, lines and points by cross products, the line at infinity of a rotated square |
+| 2 | Affine rectification from the vanishing line | `02_affine_rectification/` | the 4 frame corners of a photographed painting give two vanishing points by cross products; the vanishing line l∞ = (l1, l2, l3) builds H_p = [1 0 0; 0 1 0; l1 l2 l3], which restores parallelism (`imwarp`); then a shear matrix H_s corrects the remaining skew |
 | 3 | Camera calibration (DLT) | `03_camera_calibration_dlt/` | DLT from 3D–2D correspondences by SVD, reprojection residuals and σ0, RQ decomposition of P into K, R and the camera centre, principal point and principal ray |
 | 4 | Homography & image rectification | `04_homography_rectification/` | homography from 8 points of a tiled floor (SVD), σ0, indirect resampling of a perspective photo to an orthogonal view at 1 cm pixels ([report](04_homography_rectification/report_homography.pdf)) |
 | 5 | Fundamental matrix & epipolar lines | `05_fundamental_matrix/` | manual 8-point algorithm; automatic SIFT + FLANN + Lowe ratio test (814 good matches), RANSAC (23 inliers), normalised 8-point F; epipolar lines on both images ([report](05_fundamental_matrix/report_ask5-6.pdf)) |
@@ -37,4 +38,4 @@ Code and reports by Maria Melina Dolapsaki (student ID aivc22004). Exercises 1�
 
 - `03_camera_calibration_dlt/decomposecamera.m`, `rq3.m` and `skew.m` are Peter Kovesi's MATLAB functions (*MATLAB and Octave Functions for Computer Vision and Image Processing*), included with their original copyright notice. The input point files of exercise 3 are not included.
 - The stereo pair and ground truth in `06_dense_stereo/` come from the Middlebury Stereo Datasets (Scharstein & Szeliski, 2003).
-- Exercise 2 is not included.
+- Exercise 2 needs the photo `Brueghel.jpg`, which is not included.
